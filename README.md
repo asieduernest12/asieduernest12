@@ -12,8 +12,8 @@
 ### 📝 Notable gists
 - [Recursive nested record path type (TypeScript)](https://gist.github.com/asieduernest12/576e5119836d496c4ab2f45e7e9518ef)
 - [Type-safe object field updater](https://gist.github.com/asieduernest12/fd3a3a60ba53d35dad571f0675098355)
-- [Laravel light Docker Compose setup](https://gist.github.com/asieduernest12?q=laravel)
-- [Running Podman in a container](https://gist.github.com/asieduernest12?q=podman)
+- [Laravel light Docker Compose setup](https://gist.github.com/asieduernest12/48452919e54699a3a4d17457fd711dba)
+- [Running Podman in a container](https://gist.github.com/asieduernest12/227080ddedc8133036caef0ffb097b2e)
 
 
 # 💻Tech Stack
